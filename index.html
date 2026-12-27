@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>our winter memories</title>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+
+  <!-- Main Scene -->
+    <div class="scene">
+        <img src="Christmas.png" alt="Snowy Christmas tree with four presents" class="bg-image">
+
+        <p class="hint">
+            Click a Present <br>
+            under the tree to open <br>
+            a Memory!
+        </p>
+
+    <!-- Falling Snowflakes -->
+    <div class="snow" aria-hidden="true">
+        <span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span>
+    </div>
+
+    <!-- Invisible Clickable Spots -->
+    <a href="#memory-pink" class="present pink-box" aria-label="Open pink present"></a>
+    <a href="#memory-red" class="present red-box" aria-label="Open red present"></a>
+    <a href="#memory-blue" class="present blue-box" aria-label="Open blue present"></a>
+    <a href="#memory-green" class="present green-box" aria-label="Open green present"></a>
+
+    <!-- MEMORY 1: Pink Present -->
+    <div id="memory-pink" class="memory-modal">
+      <div class="memory-card">
+        <a href="#" class="close-btn" aria-label="Close memory">&times;</a>
+        <h2>memory #1 </h2>
+        <p>Favourite Christmas memory:<br>
+            2021: Woke up to find a Huge Lego Technic Car under the tree! <br>
+            We spent the entire day building it together and it was so much fun.
+        </p>
+      </div>
+    </div>
+
+    <!-- MEMORY 2: Red Present -->
+    <div id="memory-red" class="memory-modal">
+      <div class="memory-card">
+        <a href="#" class="close-btn" aria-label="Close memory">&times;</a>
+        <h2>memory #2 </h2>
+        <p>We Went to Thailand for the Holidays Next Year!.</p>
+      </div>
+    </div>
+
+    <!-- MEMORY 3: Blue Present -->
+    <div id="memory-blue" class="memory-modal">
+      <div class="memory-card">
+        <a href="#" class="close-btn" aria-label="Close memory">&times;</a>
+        <h2>memory #3 </h2>
+        <p>We Went to Australia for the Holidays Next Year!.</p>
+        <img src="sister.jpeg" alt="7 sisters!">
+      </div>
+    </div>
+
+    <!-- MEMORY 4: Green Present -->
+    <div id="memory-green" class="memory-modal">
+      <div class="memory-card">
+        <a href="#" class="close-btn" aria-label="Close memory">&times;</a>
+        <h2>memory #4 </h2>
+        <p>I always used to stop crying when Layla played(idk why)</p>
+        <a href="https://www.youtube.com/watch?v=TngViNw2pOo" target="_blank" rel="noopener" class="song-btn">listen to our song ♫</a>
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>
